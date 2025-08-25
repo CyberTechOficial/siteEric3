@@ -1,0 +1,402 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: rgb(32, 23, 32);
+    color: hsl(0, 0%, 98%);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* Hero Section */
+.hero-section {
+    min-height: 100vh;
+    background-color: rgb(32, 23, 32);
+    padding: 3rem 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.logo-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2rem;
+}
+
+.logo {
+    height: 5rem;
+    object-fit: contain;
+}
+
+.hero-title {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.hero-title h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    line-height: 1.2;
+    color: hsl(0, 0%, 98%);
+}
+
+.video-container {
+    margin-bottom: 3rem;
+    display: flex;
+    justify-content: center;
+}
+
+.video-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 64rem;
+    height: 0;
+    padding-bottom: 56.25%;
+    overflow: hidden;
+    border-radius: 0.5rem;
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.cta-container {
+    text-align: center;
+}
+
+.cta-button {
+    background-color: hsl(35, 100%, 60%);
+    color: black;
+    font-weight: bold;
+    font-size: 1.25rem;
+    padding: 1.5rem 3rem;
+    border: none;
+    border-radius: 9999px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.cta-button:hover {
+    background-color: hsl(35, 100%, 55%);
+    transform: scale(1.05);
+}
+
+/* Bonus Section */
+.bonus-section {
+    background-color: rgb(32, 23, 32);
+    padding: 4rem 1rem;
+}
+
+.bonus-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 2rem;
+    color: hsl(0, 0%, 98%);
+}
+
+.bonus-card {
+    background-color: rgb(32, 23, 32);
+    border-radius: 0.5rem;
+    padding: 2rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    margin-bottom: 3rem;
+    border: 1px solid hsl(0, 0%, 20%);
+}
+
+.bonus-text {
+    font-size: 1.25rem;
+    line-height: 1.6;
+    color: hsl(0, 0%, 98%);
+    text-align: center;
+}
+
+.additional-content {
+    margin-top: 3rem;
+}
+
+.content-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.content-title {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+    color: hsl(0, 0%, 98%);
+}
+
+.content-subtitle {
+    font-size: 1.125rem;
+    color: hsl(0, 0%, 65%);
+    margin-bottom: 2rem;
+}
+
+.profile-card {
+    background-color: rgb(32, 23, 32);
+    border-radius: 0.5rem;
+    padding: 2rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    border: 1px solid hsl(0, 0%, 20%);
+}
+
+.profile-content {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    text-align: left;
+}
+
+.profile-avatar {
+    flex-shrink: 0;
+}
+
+.avatar-circle {
+    width: 5rem;
+    height: 5rem;
+    background-color: hsl(0, 0%, 15%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: hsl(0, 0%, 98%);
+}
+
+.profile-info {
+    flex: 1;
+}
+
+.profile-name {
+    font-size: 1.25rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    color: hsl(0, 0%, 98%);
+}
+
+.profile-description {
+    color: hsl(0, 0%, 98%);
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+.profile-description:last-child {
+    margin-bottom: 0;
+}
+
+/* FAQ Section */
+.faq-section {
+    background-color: rgb(32, 23, 32);
+    padding: 4rem 1rem;
+}
+
+.faq-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.faq-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    color: hsl(0, 0%, 98%);
+}
+
+.faq-subtitle {
+    font-size: 1.125rem;
+    color: hsl(0, 0%, 65%);
+}
+
+.faq-list {
+    max-width: 4xl;
+    margin: 0 auto;
+}
+
+.faq-item {
+    background-color: hsl(0, 0%, 7%);
+    border-radius: 0.5rem;
+    border: 1px solid hsl(0, 0%, 20%);
+    margin-bottom: 1rem;
+    overflow: hidden;
+}
+
+.faq-question {
+    width: 100%;
+    padding: 1.5rem;
+    background: none;
+    border: none;
+    color: hsl(0, 0%, 98%);
+    font-size: 1.125rem;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.2s ease;
+}
+
+.faq-question:hover {
+    background-color: hsl(0, 0%, 15%);
+}
+
+.faq-icon {
+    color: hsl(0, 0%, 65%);
+    font-size: 1rem;
+    transition: transform 0.2s ease;
+}
+
+.faq-answer {
+    display: none;
+    padding: 0 1.5rem 1.5rem;
+}
+
+.faq-answer.active {
+    display: block;
+}
+
+.faq-answer p {
+    color: hsl(0, 0%, 65%);
+    line-height: 1.6;
+}
+
+.faq-cta {
+    text-align: center;
+    margin-top: 3rem;
+}
+
+.faq-cta-text {
+    font-size: 1.125rem;
+    margin-bottom: 1.5rem;
+    color: hsl(0, 0%, 98%);
+}
+
+.faq-cta-link {
+    color: hsl(35, 100%, 60%);
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.faq-cta-link:hover {
+    color: hsl(35, 100%, 55%);
+}
+
+/* Footer */
+.footer {
+    background-color: hsl(0, 0%, 7%);
+    padding: 3rem 1rem;
+    border-top: 1px solid hsl(0, 0%, 20%);
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.social-link {
+    color: hsl(0, 0%, 65%);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.social-link:hover {
+    color: hsl(0, 0%, 98%);
+}
+
+.social-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    background-color: hsl(0, 0%, 15%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.875rem;
+    font-weight: bold;
+}
+
+.footer-brand {
+    text-align: center;
+}
+
+.footer-text {
+    color: hsl(0, 0%, 65%);
+    font-size: 0.875rem;
+    margin-bottom: 0.5rem;
+}
+
+.brand-name {
+    color: hsl(35, 100%, 60%);
+    font-weight: bold;
+    font-size: 1.125rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-title h1 {
+        font-size: 2rem;
+    }
+    
+    .logo {
+        height: 4rem;
+    }
+    
+    .cta-button {
+        font-size: 1rem;
+        padding: 1rem 2rem;
+    }
+    
+    .bonus-title,
+    .content-title,
+    .faq-title {
+        font-size: 2rem;
+    }
+    
+    .profile-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .social-icons {
+        gap: 1rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    .hero-title h1 {
+        font-size: 3rem;
+    }
+    
+    .logo {
+        height: 7rem;
+    }
+    
+    .bonus-title,
+    .content-title,
+    .faq-title {
+        font-size: 3rem;
+    }
+}
